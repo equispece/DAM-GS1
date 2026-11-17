@@ -1,0 +1,30 @@
+# Comprimidos (el zip pasa de 100 MB)
+*.zip
+
+# Dependencias y builds
+node_modules/
+venv/
+.venv/
+__pycache__/
+.next/
+target/
+dist/
+build/
+out/
+*.class
+
+# Secretos
+.env
+.env.*
+!.env.example
+nbproject/private/
+
+# IDE / sistema
+.idea/
+.vscode/
+desktop.ini
+Thumbs.db
+
+# Instaladores de programas
+*.exe
+*.msi
